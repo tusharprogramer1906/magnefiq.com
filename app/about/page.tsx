@@ -5,8 +5,8 @@ import { Target, Lightbulb, Award } from 'lucide-react'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'About Magnefiq | Digital Marketing Agency',
-  description: 'Learn about Magnefiq, a results-driven digital marketing agency in South Delhi helping businesses grow through SEO, social media, paid ads, and web development.',
+  title: 'About Magnefiq | Global Digital Marketing Agency',
+  description: 'Learn about Magnefiq, a results-driven digital marketing agency helping businesses worldwide grow through SEO, social media, paid ads, and web development.',
   alternates: {
     canonical: './',
   },
@@ -24,7 +24,7 @@ export default function AboutPage() {
               Who We <span className="text-accent">Are</span>
             </h1>
             <p className="text-xl text-muted-foreground">
-              Magnefiq is a results-driven digital marketing agency based in South Delhi, India. We help businesses across industries establish a strong online presence and achieve sustainable growth.
+              Magnefiq is a results-driven digital marketing agency helping businesses worldwide establish a strong online presence and achieve sustainable growth. We partner with growth-focused businesses across industries and geographies.
             </p>
           </div>
         </section>
@@ -109,7 +109,7 @@ export default function AboutPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
-                { title: 'Local Expertise', description: 'Deep understanding of South Delhi market and local business needs.' },
+                { title: 'Global Expertise', description: 'Deep understanding of diverse markets and business needs across industries.' },
                 { title: 'Personalized Approach', description: 'Customized strategies, not template-based solutions for every client.' },
                 { title: 'Transparent Reporting', description: 'Weekly updates and detailed reports so you always know how campaigns perform.' },
                 { title: 'Results-Focused', description: 'Every strategy is tied to measurable business outcomes and ROI.' },

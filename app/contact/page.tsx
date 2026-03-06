@@ -5,7 +5,7 @@ import { Mail, Phone, MapPin, Clock } from 'lucide-react'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Contact Magnefiq | Digital Marketing Agency in South Delhi',
+  title: 'Contact Magnefiq | Global Digital Marketing Agency',
   description: 'Get in touch with Magnefiq for digital marketing services. Phone, email, or contact form. We respond within 24 hours.',
   alternates: {
     canonical: './',
@@ -24,7 +24,7 @@ export default function ContactPage() {
               Get in <span className="text-accent">Touch</span>
             </h1>
             <p className="text-xl text-muted-foreground">
-              Let's discuss your digital marketing goals and create a strategy to help your South Delhi business grow. We'll get back to you within 24 hours.
+              Let's discuss your digital marketing goals and create a strategy to help your business grow. We'll get back to you within 24 hours.
             </p>
           </div>
         </section>
@@ -171,7 +171,7 @@ export default function ContactPage() {
                 },
                 {
                   q: 'Do you work with small businesses?',
-                  a: 'Absolutely! We specialize in helping startups and small businesses in South Delhi establish their online presence and grow.',
+                  a: 'Absolutely! We specialize in helping startups and small businesses worldwide establish their online presence and grow.',
                 },
               ].map((item, index) => (
                 <details key={index} className="bg-background rounded-lg p-6 border border-border hover:border-accent/30 transition-colors group">

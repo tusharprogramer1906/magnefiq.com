@@ -24,7 +24,7 @@ export default function AuditPage() {
               Get Your Free Digital Marketing <span className="text-accent">Audit</span>
             </h1>
             <p className="text-xl text-muted-foreground mb-8">
-              Discover where your digital marketing stands, what's working, what's not, and exactly how to grow your South Delhi business online.
+              Discover where your digital marketing stands, what's working, what's not, and exactly how to grow your business online.
             </p>
             <div className="flex justify-center gap-8 text-lg font-semibold">
               <div className="flex items-center gap-2 text-accent">
@@ -70,7 +70,7 @@ export default function AuditPage() {
                 {
                   icon: '🎯',
                   title: 'Local SEO Check',
-                  description: 'Evaluation of your Google Business Profile, local citations, and local search visibility in South Delhi.',
+                  description: 'Evaluation of your Google Business Profile, local citations, and local search visibility in your target markets.',
                 },
                 {
                   icon: '📈',

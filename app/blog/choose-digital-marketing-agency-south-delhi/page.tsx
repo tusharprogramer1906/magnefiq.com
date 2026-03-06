@@ -5,8 +5,8 @@ import { Calendar, User } from 'lucide-react'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'How to Choose the Right Digital Marketing Agency in South Delhi',
-  description: '7 key factors to consider when selecting a digital marketing agency for your South Delhi business. Find the perfect agency fit.',
+  title: 'How to Choose the Right Digital Marketing Agency | Magnefiq',
+  description: '7 key factors to consider when selecting a digital marketing agency for your business. Find the perfect agency fit.',
   alternates: {
     canonical: './',
   },
@@ -31,7 +31,7 @@ export default function BlogPost() {
               </span>
             </div>
             <h1 className="text-5xl sm:text-6xl font-bold leading-tight mb-6">
-              How to Choose the Right Digital Marketing Agency in South Delhi
+              How to Choose the Right Digital Marketing Agency
             </h1>
             <div className="flex flex-col sm:flex-row gap-6 text-muted-foreground">
               <div className="flex items-center gap-2">
@@ -59,9 +59,9 @@ export default function BlogPost() {
                 Ask for case studies and portfolio examples. A reputable agency should have documented results showing how they've helped similar businesses achieve their goals. Look for specific metrics like traffic growth, lead generation, and revenue increase.
               </p>
 
-              <h2 className="text-3xl font-bold mt-8 mb-4">2. Local Expertise in South Delhi</h2>
+              <h2 className="text-3xl font-bold mt-8 mb-4">2. Market Expertise</h2>
               <p>
-                Choose an agency that understands the South Delhi market. They should know the local competition, customer behavior, and Google Local ranking factors specific to your area. Local expertise translates to better results.
+                Choose an agency that understands your market. They should know the competition, customer behavior, and ranking factors specific to your industry and geography. Market expertise translates to better results.
               </p>
 
               <h2 className="text-3xl font-bold mt-8 mb-4">3. Transparent Communication & Reporting</h2>
@@ -103,7 +103,7 @@ export default function BlogPost() {
             <div className="mt-16 p-8 bg-gradient-to-r from-accent/10 to-accent/5 rounded-xl border border-accent/20">
               <h3 className="text-2xl font-bold mb-4">Need Help Choosing an Agency?</h3>
               <p className="text-muted-foreground mb-6">
-                At Magnefiq, we combine proven expertise with local South Delhi knowledge. Get a free consultation to see if we're the right fit for your business.
+                At Magnefiq, we combine proven expertise with deep market understanding. Get a free consultation to see if we're the right fit for your business.
               </p>
               <Link
                 href="/audit"

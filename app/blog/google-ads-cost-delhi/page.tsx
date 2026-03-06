@@ -6,20 +6,20 @@ import type { Metadata } from 'next'
 import { getArticleSchema, getFAQSchema } from '@/lib/schema'
 
 export const metadata: Metadata = {
-  title: 'Google Ads Cost in Delhi: Complete Pricing Guide (2026) | Magnefiq',
-  description: 'What does Google Ads cost in Delhi? Full pricing guide for businesses—CPC, budgets, management fees & how to get the best ROI. Get a free audit.',
+  title: 'Google Ads Cost: Complete Pricing Guide (2026) | Magnefiq',
+  description: 'What does Google Ads cost? Full pricing guide for businesses—CPC, budgets, management fees & how to get the best ROI. Get a free audit.',
   alternates: {
     canonical: 'https://www.magnefiq.in/blog/google-ads-cost-delhi',
   },
   openGraph: {
-    title: 'Google Ads Cost in Delhi: Complete Pricing Guide (2026) | Magnefiq',
-    description: 'What does Google Ads cost in Delhi? Full pricing guide for businesses—CPC, budgets, management fees & how to get the best ROI. Get a free audit.',
+    title: 'Google Ads Cost: Complete Pricing Guide (2026) | Magnefiq',
+    description: 'What does Google Ads cost? Full pricing guide for businesses—CPC, budgets, management fees & how to get the best ROI. Get a free audit.',
     type: 'article',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Google Ads Cost in Delhi: Complete Pricing Guide (2026) | Magnefiq',
-    description: 'What does Google Ads cost in Delhi? Full pricing guide—CPC, budgets, management fees & ROI. Get a free audit.',
+    title: 'Google Ads Cost: Complete Pricing Guide (2026) | Magnefiq',
+    description: 'What does Google Ads cost? Full pricing guide—CPC, budgets, management fees & ROI. Get a free audit.',
   },
 }
 
@@ -215,7 +215,7 @@ export default function BlogPost() {
                 For businesses serving South Delhi (Greater Kailash, Saket, Hauz Khas, Lajpat Nagar, Defence Colony, and nearby areas), targeting can significantly affect your Google Ads cost in Delhi. Location-specific campaigns (e.g. “South Delhi” or radius around your location) often have lower CPCs than broad “Delhi” or “NCR” and attract people more likely to visit or call. Combine this with “near me” and area-based keywords for better relevance and conversion rates.
               </p>
               <p className="text-muted-foreground mb-4">
-                Many Delhi businesses also run Google Ads alongside SEO and local SEO. Paid search delivers immediate visibility while organic and local efforts build over time. If you’d like to discuss both channels and how they fit your budget, <Link href="/contact" className="text-accent hover:underline">get in touch</Link>. We help South Delhi and NCR businesses with Google Ads strategy, setup, and ongoing optimisation.
+                Many Delhi businesses also run Google Ads alongside SEO and local SEO. Paid search delivers immediate visibility while organic and local efforts build over time. If you’d like to discuss both channels and how they fit your budget, <Link href="/contact" className="text-accent hover:underline">get in touch</Link>. We help businesses with Google Ads strategy, setup, and ongoing optimisation.
               </p>
 
               <h2 className="text-3xl font-bold mt-10 mb-4">How to Get the Best ROI on Your Google Ads Spend</h2>

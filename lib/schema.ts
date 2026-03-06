@@ -7,7 +7,7 @@ export const getLocalBusinessSchema = () => {
   
   return {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
+    '@type': 'Organization',
     '@id': `${siteUrl}/#organization`,
     name: 'Magnefiq',
     alternateName: 'Magnefiq Digital Marketing Agency',
@@ -17,41 +17,18 @@ export const getLocalBusinessSchema = () => {
     telephone: '+91-8527350322',
     email: 'magnefiq.co@gmail.com',
     slogan: 'Be Seen. Be Chosen.',
-    description: 'Magnefiq is a results-driven digital marketing agency in South Delhi, India, specializing in SEO, local SEO, social media marketing, Google Ads, and website development. We help South Delhi businesses achieve top Google rankings, dominate local search results, and drive measurable growth through data-driven strategies.',
+    description: 'Magnefiq is a performance-driven digital marketing agency helping businesses worldwide grow through SEO, paid advertising, social media marketing, Google Ads, and website development. We help growth-focused businesses achieve top rankings and drive measurable growth through data-driven strategies.',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Chattarpur',
-      addressLocality: 'South Delhi',
+      addressLocality: 'New Delhi',
       addressRegion: 'Delhi',
       postalCode: '110030',
       addressCountry: 'IN',
     },
-    areaServed: [
-      {
-        '@type': 'City',
-        name: 'South Delhi',
-      },
-      {
-        '@type': 'City',
-        name: 'Greater Kailash',
-      },
-      {
-        '@type': 'City',
-        name: 'Saket',
-      },
-      {
-        '@type': 'City',
-        name: 'Hauz Khas',
-      },
-      {
-        '@type': 'City',
-        name: 'Lajpat Nagar',
-      },
-    ],
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: '28.4914',
-      longitude: '77.1882',
+    areaServed: {
+      '@type': 'Place',
+      name: 'Worldwide',
     },
     openingHoursSpecification: [
       {
@@ -93,20 +70,20 @@ export const getServiceSchema = (serviceType: string, serviceName: string, descr
     name: serviceName,
     description: description,
     provider: {
-      '@type': 'LocalBusiness',
+      '@type': 'Organization',
       name: 'Magnefiq',
       url: siteUrl,
       telephone: '+91-8527350322',
       address: {
         '@type': 'PostalAddress',
-        addressLocality: 'South Delhi',
+        addressLocality: 'New Delhi',
         addressRegion: 'Delhi',
         addressCountry: 'IN',
       },
     },
     areaServed: {
-      '@type': 'City',
-      name: 'South Delhi',
+      '@type': 'Place',
+      name: 'Worldwide',
     },
     availableChannel: {
       '@type': 'ServiceChannel',

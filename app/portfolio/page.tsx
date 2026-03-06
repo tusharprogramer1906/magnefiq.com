@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Portfolio | Magnefiq Digital Marketing Work',
-  description: 'See our latest digital marketing projects and case studies. Results from South Delhi businesses we\'ve helped grow.',
+  description: 'See our latest digital marketing projects and case studies. Results from businesses we\'ve helped grow worldwide.',
   alternates: {
     canonical: './',
   },
@@ -17,7 +17,7 @@ const projects = [
     id: 1,
     title: 'AMARA HOTELS – Local SEO Growth',
     category: 'Local SEO & Google Business Optimization',
-    description: 'Increased hotel visibility, calls, and walk-ins in South Delhi through Google Business optimization and local keyword dominance.',
+    description: 'Increased hotel visibility, calls, and walk-ins through Google Business optimization and local keyword dominance.',
     metrics: [
       { label: 'Search Appearances', value: '+25,588' },
       { label: 'Direction Requests', value: '+5,529' },
@@ -107,7 +107,7 @@ export default function PortfolioPage() {
               Our Digital Marketing <span className="text-accent">Portfolio</span>
             </h1>
             <p className="text-xl text-muted-foreground">
-              See how we've helped South Delhi businesses grow through SEO, Google Ads, social media, and web development.
+              See how we've helped businesses grow through SEO, Google Ads, social media, and web development.
             </p>
           </div>
         </section>
@@ -188,7 +188,7 @@ export default function PortfolioPage() {
                 </div>
                 <div className="text-4xl font-bold text-accent mb-2">15+</div>
                 <p className="text-muted-foreground font-semibold mb-2">Local Businesses Scaled</p>
-                <p className="text-muted-foreground text-sm">Across hospitality, cafés, retail, fashion, and service-based brands in South Delhi.</p>
+                <p className="text-muted-foreground text-sm">Across hospitality, cafés, retail, fashion, and service-based brands worldwide.</p>
               </div>
               <div className="bg-card rounded-lg p-8 border border-border text-center">
                 <div className="flex items-center justify-center h-12 w-12 rounded-lg bg-accent/20 mx-auto mb-4">
@@ -250,7 +250,7 @@ export default function PortfolioPage() {
               Ready to Be Our Next <span className="text-accent">Success Story</span>?
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
-              Let's discuss how we can help your South Delhi business achieve similar (or better!) results.
+              Let's discuss how we can help your business achieve similar (or better!) results.
             </p>
             <Link
               href="/contact"

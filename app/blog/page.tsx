@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Digital Marketing Blog | SEO, Google Ads & Social Media Tips | Magnefiq',
-  description: 'Read expert insights on digital marketing, SEO, Google Ads, social media marketing, and business growth strategies for South Delhi businesses.',
+  description: 'Read expert insights on digital marketing, SEO, Google Ads, social media marketing, and business growth strategies for growth-focused businesses.',
   keywords: ['digital marketing blog', 'SEO blog', 'Google Ads tips', 'social media marketing'],
   alternates: {
     canonical: './',
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
 const blogPosts = [
   {
     id: 1,
-    title: 'How to Choose the Right Digital Marketing Agency in South Delhi',
-    excerpt: 'Choosing the right digital marketing agency can be overwhelming. Here are 7 key factors to consider when selecting an agency for your South Delhi business.',
+    title: 'How to Choose the Right Digital Marketing Agency',
+    excerpt: 'Choosing the right digital marketing agency can be overwhelming. Here are 7 key factors to consider when selecting an agency for your business.',
     category: 'Agency Selection',
     author: 'Magnefiq Team',
     date: 'December 20, 2025',
@@ -26,8 +26,8 @@ const blogPosts = [
   },
   {
     id: 2,
-    title: 'Cost of Digital Marketing Services in Delhi (2026 Guide)',
-    excerpt: 'What should you expect to pay for digital marketing services in Delhi? Here\'s a comprehensive guide to pricing for SEO, PPC, social media, and web development.',
+    title: 'Cost of Digital Marketing Services (2026 Guide)',
+    excerpt: 'What should you expect to pay for digital marketing services? Here\'s a comprehensive guide to pricing for SEO, PPC, social media, and web development.',
     category: 'Pricing',
     author: 'Magnefiq Team',
     date: 'December 28, 2025',
@@ -46,8 +46,8 @@ const blogPosts = [
   },
   {
     id: 4,
-    title: 'Complete Local SEO Checklist for South Delhi Businesses',
-    excerpt: 'A step-by-step checklist to optimize your local SEO and dominate Google Maps and local search results in South Delhi.',
+    title: 'Complete Local SEO Checklist for Businesses',
+    excerpt: 'A step-by-step checklist to optimize your local SEO and dominate Google Maps and local search results in your target markets.',
     category: 'SEO',
     author: 'Magnefiq Team',
     date: 'January 10, 2026',
@@ -64,8 +64,8 @@ const blogPosts = [
   },
   {
     id: 6,
-    title: 'Best Digital Marketing Agency in South Delhi (2026 Guide)',
-    excerpt: 'Discover the best digital marketing agency in South Delhi in 2026. Compare services, pricing, and results. Get a free audit from Magnefiq today.',
+    title: 'Best Digital Marketing Agency (2026 Guide)',
+    excerpt: 'Discover the best digital marketing agency in 2026. Compare services, pricing, and results. Get a free audit from Magnefiq today.',
     category: 'Agency Selection', 
     author: 'Magnefiq Team',
     date: 'January 20, 2026',
@@ -74,8 +74,8 @@ const blogPosts = [
   },
   {
     id: 7,
-    title: 'Best SEO Company in South Delhi for Small Businesses (2026)',
-    excerpt: 'Find the best SEO company in South Delhi for small businesses. Local expertise, transparent pricing, and proven results. Get a free SEO audit today.',
+    title: 'Best SEO Company for Small Businesses (2026)',
+    excerpt: 'Find the best SEO company for small businesses. Local expertise, transparent pricing, and proven results. Get a free SEO audit today.',
     category: 'SEO',
     author: 'Magnefiq Team',
     date: 'February 24, 2026',
@@ -83,8 +83,8 @@ const blogPosts = [
   },
   {
     id: 8,
-    title: 'Google Ads Cost in Delhi: Complete Pricing Guide',
-    excerpt: 'What does Google Ads cost in Delhi? Full pricing guide for businesses—CPC, budgets, management fees & how to get the best ROI. Get a free audit.',
+    title: 'Google Ads Cost: Complete Pricing Guide',
+    excerpt: 'What does Google Ads cost? Full pricing guide for businesses—CPC, budgets, management fees & how to get the best ROI. Get a free audit.',
     category: 'Google Ads',
     author: 'Magnefiq Team',
     date: 'March 3, 2026',
@@ -106,7 +106,7 @@ export default function BlogPage() {
               Digital Marketing <span className="text-accent">Blog</span>
             </h1>
             <p className="text-xl text-muted-foreground">
-              Expert insights on SEO, Google Ads, social media marketing, and digital growth strategies for South Delhi businesses.
+              Expert insights on SEO, Google Ads, social media marketing, and digital growth strategies for growth-focused businesses.
             </p>
           </div>
         </section>

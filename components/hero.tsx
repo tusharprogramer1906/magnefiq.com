@@ -24,14 +24,9 @@ export function Hero() {
         </h1>
 
         {/* Subheading */}
-        <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto mb-2">
-          Magnefiq is a performance-focused digital marketing agency in South Delhi helping businesses grow through{' '}
-          <span className="text-accent font-semibold">SEO, Social Media, Paid Advertising, and Website Development</span>. We focus on delivering measurable results that drive visibility, engagement, and long-term success.
-        </p>
-
-        {/* Location */}
-        <p className="text-sm text-muted-foreground mb-8">
-          Serving Greater Kailash, Saket, South Extension, Hauz Khas & Lajpat Nagar
+        <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
+          Magnefiq is a performance-driven digital marketing agency helping businesses worldwide grow through{' '}
+          <span className="text-accent font-semibold">SEO, Paid Advertising, Social Media Marketing, and High-Converting Websites</span>. We focus on delivering measurable results that drive visibility, engagement, and long-term success.
         </p>
 
         {/* CTA Buttons */}

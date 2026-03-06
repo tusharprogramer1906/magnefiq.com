@@ -6,9 +6,9 @@ import type { Metadata } from 'next'
 import { getServiceSchema } from '@/lib/schema'
 
 export const metadata: Metadata = {
-  title: 'SEO & Local SEO Services in South Delhi | Magnefiq',
-  description: 'Get top Google rankings with our expert SEO & local SEO services in South Delhi. On-page optimization, link building, Google Business Profile management.',
-  keywords: ['SEO South Delhi', 'local SEO', 'Google Business Profile', 'SEO services'],
+  title: 'SEO & Local SEO Services | Magnefiq – Global Digital Marketing',
+  description: 'Get top Google rankings with expert SEO & local SEO services for businesses competing in global search markets. On-page optimization, link building, Google Business Profile.',
+  keywords: ['SEO services', 'local SEO', 'Google Business Profile', 'search engine optimization'],
   alternates: {
     canonical: './',
   },
@@ -18,7 +18,7 @@ export default function SEOServices() {
   const serviceSchema = getServiceSchema(
     'SEO & Local SEO',
     'SEO & Local SEO',
-    'Expert SEO and Local SEO services in South Delhi to help your business rank higher on Google and dominate local search results. Comprehensive on-page optimization, technical SEO audits, local SEO, Google Business Profile management, keyword research, competitor analysis, and link building.'
+    'Expert SEO and Local SEO services for businesses competing in global search markets. Rank higher on Google and dominate search results. Comprehensive on-page optimization, technical SEO audits, local SEO, Google Business Profile management, keyword research, competitor analysis, and link building.'
   )
 
   const features = [
@@ -47,10 +47,10 @@ export default function SEOServices() {
               </Link>
             </div>
             <h1 className="text-5xl sm:text-6xl font-bold leading-tight mb-6">
-              SEO & Local SEO Services in <span className="text-accent">South Delhi</span>
+              SEO & Local SEO <span className="text-accent">Services</span>
             </h1>
             <p className="text-xl text-muted-foreground mb-8">
-              Get your website ranking higher on Google with our comprehensive SEO services. We specialize in helping South Delhi businesses attract local customers through strategic search engine optimization.
+              Get your website ranking higher on Google with our comprehensive SEO services. We help businesses competing in global search markets attract qualified traffic through strategic search engine optimization.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -105,7 +105,7 @@ export default function SEOServices() {
                   <MapPin className="w-10 h-10 text-accent mb-4" />
                   <h3 className="text-xl font-bold mb-3">Local Domination</h3>
                   <p className="text-muted-foreground text-sm">
-                    Rank at the top of local search results in South Delhi and surrounding areas.
+                    Rank at the top of local search results and Google Maps in your target markets.
                   </p>
                 </div>
                 <div className="bg-accent/10 rounded-2xl p-8 border border-accent/20">
@@ -177,10 +177,10 @@ export default function SEOServices() {
         <section className="py-20 bg-gradient-to-r from-accent/10 to-transparent border-t border-border">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-4xl font-bold mb-4">
-              Ready to Dominate Local Search?
+              Ready to Dominate Search?
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
-              Let's discuss how we can help your South Delhi business rank higher and attract more customers through SEO. <Link href="/blog/best-digital-marketing-agency-south-delhi-2026" className="text-accent hover:underline">Compare agencies with our 2026 guide</Link>.
+              Let's discuss how we can help your business rank higher and attract more customers through SEO. <Link href="/blog/best-digital-marketing-agency-south-delhi-2026" className="text-accent hover:underline">Compare agencies with our 2026 guide</Link>.
             </p>
             <Link
               href="/audit"

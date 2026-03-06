@@ -7,10 +7,10 @@ import { getLocalBusinessSchema, getServiceSchema } from '@/lib/schema'
 export default function Home() {
   const localBusinessSchema = getLocalBusinessSchema()
   const serviceSchemas = [
-    getServiceSchema('Digital Marketing', 'SEO & Local SEO', 'Expert SEO and Local SEO services in South Delhi to help your business rank higher on Google and dominate local search results.'),
-    getServiceSchema('Digital Marketing', 'Social Media Marketing', 'Build a strong brand presence on Instagram, Facebook, and LinkedIn with strategic content and targeted ad campaigns in South Delhi.'),
-    getServiceSchema('Digital Marketing', 'Google Ads / PPC', 'Maximize ROI with expert Google Ads and PPC management services for South Delhi businesses. Drive qualified leads and conversions.'),
-    getServiceSchema('Web Development', 'Website Design & Development', 'Professional website design and development services for South Delhi businesses. Modern, fast, and SEO-optimized websites.'),
+    getServiceSchema('Digital Marketing', 'SEO & Local SEO', 'Expert SEO and Local SEO services for businesses competing in global search markets. Rank higher on Google and dominate search results.'),
+    getServiceSchema('Digital Marketing', 'Social Media Marketing', 'Build a strong brand presence on Instagram, Facebook, and LinkedIn with strategic content and targeted ad campaigns for businesses worldwide.'),
+    getServiceSchema('Digital Marketing', 'Google Ads / PPC', 'Maximize ROI with expert Google Ads and PPC management services for growth-focused businesses. Drive qualified leads and conversions.'),
+    getServiceSchema('Web Development', 'Website Design & Development', 'Professional website design and development services for businesses across industries. Modern, fast, and SEO-optimized websites.'),
   ]
 
   return (
@@ -69,9 +69,9 @@ export default function Home() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold mb-2">Local SEO Experts</h3>
+                  <h3 className="text-xl font-bold mb-2">Search & Local SEO Experts</h3>
                   <p className="text-muted-foreground">
-                    Specialized in helping South Delhi businesses dominate local search results and Google Maps rankings.
+                    Specialized in helping businesses dominate search results and local pack rankings in their target markets.
                   </p>
                 </div>
               </div>
@@ -111,38 +111,38 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Locations Section */}
+        {/* Global Reach Section */}
         <section className="py-20 bg-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              Serving South <span className="text-accent">Delhi</span>
+              Serving Businesses <span className="text-accent">Worldwide</span>
             </h2>
             <p className="text-muted-foreground mb-12 max-w-2xl mx-auto">
-              We're your digital marketing agency for Greater Kailash, Saket, South Extension, Hauz Khas, Lajpat Nagar, and surrounding areas.
+              We partner with growth-focused businesses across industries and geographies. From startups to established brands, we deliver results that scale.
             </p>
             
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
               {[
-                'Greater Kailash (GK)',
-                'Saket',
-                'South Extension',
-                'Hauz Khas',
-                'Lajpat Nagar',
-                'Chattarpur',
-                'Neb Sarai',
-                'Kalkaji',
-                'Green Park',
-                'Friends Colony'
-              ].map((location) => (
-                <div key={location} className="p-4 bg-card rounded-lg border border-border hover:border-accent/30 transition-colors">
-                  <p className="font-medium text-sm">{location}</p>
+                'E-Commerce',
+                'SaaS',
+                'Professional Services',
+                'Healthcare',
+                'Real Estate',
+                'Consulting',
+                'Manufacturing',
+                'Retail',
+                'B2B',
+                'Service-Based'
+              ].map((industry) => (
+                <div key={industry} className="p-4 bg-card rounded-lg border border-border hover:border-accent/30 transition-colors">
+                  <p className="font-medium text-sm">{industry}</p>
                 </div>
               ))}
             </div>
 
             <div className="mt-12 flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a href="/locations/south-delhi" className="inline-block px-8 py-3 bg-card border border-accent/30 text-foreground rounded-full font-semibold hover:bg-card/80 transition-all hover:border-accent">
-                Explore All Locations
+                Our Presence & Team
               </a>
               <a href="/blog/best-digital-marketing-agency-south-delhi-2026" className="text-accent hover:underline font-medium">
                 Read our 2026 agency guide →

@@ -6,8 +6,8 @@ import type { Metadata } from 'next'
 import { getServiceSchema } from '@/lib/schema'
 
 export const metadata: Metadata = {
-  title: 'Branding & Content Creation Agency in South Delhi | Magnefiq',
-  description: 'Build a distinctive brand identity with logo design, brand strategy, content creation, and design services for South Delhi businesses.',
+  title: 'Branding & Content Creation | Magnefiq – Global Digital Marketing',
+  description: 'Build a distinctive brand identity with logo design, brand strategy, content creation, and design services for businesses worldwide.',
   keywords: ['branding agency', 'content creation', 'logo design', 'brand strategy'],
   alternates: {
     canonical: './',
@@ -18,7 +18,7 @@ export default function BrandingContentServices() {
   const serviceSchema = getServiceSchema(
     'Branding & Content Creation',
     'Branding & Content Creation',
-    'Build a distinctive brand identity with logo design, brand strategy, content creation, and design services for South Delhi businesses. Logo design and brand identity, brand strategy and positioning, marketing collateral design, content strategy, visual content creation, and copywriting.'
+    'Build a distinctive brand identity with logo design, brand strategy, content creation, and design services for businesses worldwide. Logo design and brand identity, brand strategy and positioning, marketing collateral design, content strategy, visual content creation, and copywriting.'
   )
 
   const services = [
@@ -47,7 +47,7 @@ export default function BrandingContentServices() {
               </Link>
             </div>
             <h1 className="text-5xl sm:text-6xl font-bold leading-tight mb-6">
-              Branding & Content Creation in <span className="text-accent">South Delhi</span>
+              Branding & <span className="text-accent">Content Creation</span>
             </h1>
             <p className="text-xl text-muted-foreground mb-8">
               Stand out from competition with a memorable brand identity and compelling content. From logo design to content strategy, we create the visual and written assets that tell your story.
@@ -208,7 +208,7 @@ export default function BrandingContentServices() {
               Ready to Build Your Brand?
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
-              Let's create a distinctive brand identity that helps your South Delhi business stand out and succeed.
+              Let's create a distinctive brand identity that helps your business stand out and succeed.
             </p>
             <Link
               href="/contact"

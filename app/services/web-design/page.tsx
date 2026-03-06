@@ -6,8 +6,8 @@ import type { Metadata } from 'next'
 import { getServiceSchema } from '@/lib/schema'
 
 export const metadata: Metadata = {
-  title: 'Website Design & Development Agency in South Delhi | Magnefiq',
-  description: 'Custom website design and development services. SEO-optimized, mobile-first, conversion-focused websites that generate leads and sales.',
+  title: 'Website Design & Development | Magnefiq – Global Digital Marketing',
+  description: 'Custom website design and development services. SEO-optimized, mobile-first, conversion-focused websites that generate leads and sales for businesses worldwide.',
   keywords: ['website design', 'web development', 'web design agency', 'custom website'],
   alternates: {
     canonical: './',
@@ -18,7 +18,7 @@ export default function WebDesignServices() {
   const serviceSchema = getServiceSchema(
     'Website Design & Development',
     'Website Design & Development',
-    'Professional website design and development services for South Delhi businesses. Modern, fast, and SEO-optimized websites with mobile-first responsive design, fast loading speeds, e-commerce capabilities, CMS integration, and conversion-focused layouts.'
+    'Professional website design and development services for businesses across industries. Modern, fast, and SEO-optimized websites with mobile-first responsive design, fast loading speeds, e-commerce capabilities, CMS integration, and conversion-focused layouts.'
   )
 
   const features = [
@@ -47,7 +47,7 @@ export default function WebDesignServices() {
               </Link>
             </div>
             <h1 className="text-5xl sm:text-6xl font-bold leading-tight mb-6">
-              Website Design & Development in <span className="text-accent">South Delhi</span>
+              Website Design & <span className="text-accent">Development</span>
             </h1>
             <p className="text-xl text-muted-foreground mb-8">
               Your website is your digital storefront. We design and build SEO-optimized, mobile-first, conversion-focused websites that not only look professional but also generate leads and sales.

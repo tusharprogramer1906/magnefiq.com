@@ -6,8 +6,8 @@ import type { Metadata } from 'next'
 import { getServiceSchema } from '@/lib/schema'
 
 export const metadata: Metadata = {
-  title: 'Google Ads Agency in South Delhi | PPC Management | Magnefiq',
-  description: 'Expert Google Ads management for search, display, and shopping ads. ROI-driven campaigns with transparent reporting.',
+  title: 'Google Ads & PPC Management | Magnefiq – Global Digital Marketing',
+  description: 'Expert Google Ads management for search, display, and shopping ads. ROI-driven campaigns with transparent reporting for businesses worldwide.',
   keywords: ['Google Ads', 'PPC', 'Google Ads agency', 'search ads'],
   alternates: {
     canonical: './',
@@ -18,7 +18,7 @@ export default function GoogleAdsServices() {
   const serviceSchema = getServiceSchema(
     'Google Ads / PPC',
     'Google Ads / PPC',
-    'Maximize ROI with expert Google Ads and PPC management services for South Delhi businesses. Drive qualified leads and conversions through Google Search Ads, Display Network campaigns, remarketing, Google Shopping ads, conversion tracking, and continuous optimization.'
+    'Maximize ROI with expert Google Ads and PPC management services for growth-focused businesses. Drive qualified leads and conversions through Google Search Ads, Display Network campaigns, remarketing, Google Shopping ads, conversion tracking, and continuous optimization.'
   )
 
   const features = [
@@ -47,7 +47,7 @@ export default function GoogleAdsServices() {
               </Link>
             </div>
             <h1 className="text-5xl sm:text-6xl font-bold leading-tight mb-6">
-              Google Ads Agency in <span className="text-accent">South Delhi</span>
+              Google Ads & <span className="text-accent">PPC Management</span>
             </h1>
             <p className="text-xl text-muted-foreground mb-8">
               Get immediate visibility and drive qualified leads with ROI-focused Google Ads campaigns. We manage every aspect from strategy to optimization.
@@ -202,7 +202,7 @@ export default function GoogleAdsServices() {
               Ready to Drive More Sales?
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
-              Let's analyze your current Google Ads performance and create a strategy to maximize your ROI. <Link href="/blog/best-digital-marketing-agency-south-delhi-2026" className="text-accent hover:underline">See our 2026 guide to South Delhi agencies</Link>.
+              Let's analyze your current Google Ads performance and create a strategy to maximize your ROI. <Link href="/blog/best-digital-marketing-agency-south-delhi-2026" className="text-accent hover:underline">See our 2026 agency guide</Link>.
             </p>
             <Link
               href="/audit"

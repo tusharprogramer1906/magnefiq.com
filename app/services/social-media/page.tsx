@@ -6,8 +6,8 @@ import type { Metadata } from 'next'
 import { getServiceSchema } from '@/lib/schema'
 
 export const metadata: Metadata = {
-  title: 'Social Media Marketing Agency in South Delhi | Magnefiq',
-  description: 'Build your brand on Instagram, Facebook & LinkedIn with our social media marketing services. Strategy, content creation, and targeted ad campaigns.',
+  title: 'Social Media Marketing Agency | Magnefiq – Global Digital Marketing',
+  description: 'Build your brand on Instagram, Facebook & LinkedIn with our social media marketing services. Strategy, content creation, and targeted ad campaigns for businesses worldwide.',
   keywords: ['social media marketing', 'Instagram marketing', 'Facebook ads', 'social media agency'],
   alternates: {
     canonical: './',
@@ -18,7 +18,7 @@ export default function SocialMediaServices() {
   const serviceSchema = getServiceSchema(
     'Social Media Marketing',
     'Social Media Marketing',
-    'Build a strong brand presence on Instagram, Facebook, and LinkedIn with strategic content and targeted ad campaigns in South Delhi. Instagram marketing and management, Facebook and LinkedIn strategy, content creation, influencer partnerships, targeted ad campaigns, and community management.'
+    'Build a strong brand presence on Instagram, Facebook, and LinkedIn with strategic content and targeted ad campaigns for businesses worldwide. Instagram marketing and management, Facebook and LinkedIn strategy, content creation, influencer partnerships, targeted ad campaigns, and community management.'
   )
 
   const services = [
@@ -47,7 +47,7 @@ export default function SocialMediaServices() {
               </Link>
             </div>
             <h1 className="text-5xl sm:text-6xl font-bold leading-tight mb-6">
-              Social Media Marketing Agency in <span className="text-accent">South Delhi</span>
+              Social Media <span className="text-accent">Marketing</span>
             </h1>
             <p className="text-xl text-muted-foreground mb-8">
               Build a powerful brand presence and connect with your audience on Instagram, Facebook, LinkedIn, and other platforms. We create engaging content and run targeted campaigns that drive real results.
@@ -172,7 +172,7 @@ export default function SocialMediaServices() {
               Turn Followers into Customers
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
-              Let's build a social media strategy that drives real business results for your South Delhi brand.
+              Let's build a social media strategy that drives real business results for your brand.
             </p>
             <Link
               href="/contact"

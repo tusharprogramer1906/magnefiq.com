@@ -6,8 +6,8 @@ import type { Metadata } from 'next'
 import { getServiceSchema } from '@/lib/schema'
 
 export const metadata: Metadata = {
-  title: 'Marketing Automation Agency in South Delhi | Lead Generation | Magnefiq',
-  description: 'Automate your marketing with email automation, lead nurturing, WhatsApp campaigns, and workflow automation to scale your South Delhi business.',
+  title: 'Marketing Automation | Lead Generation | Magnefiq – Global Digital Marketing',
+  description: 'Automate your marketing with email automation, lead nurturing, WhatsApp campaigns, and workflow automation to scale your business.',
   keywords: ['marketing automation', 'email automation', 'lead nurturing', 'automation agency'],
   alternates: {
     canonical: './',
@@ -18,7 +18,7 @@ export default function MarketingAutomationServices() {
   const serviceSchema = getServiceSchema(
     'Marketing Automation',
     'Marketing Automation',
-    'Automate your marketing with email automation, lead nurturing, WhatsApp campaigns, and workflow automation to scale your South Delhi business. Email marketing automation, WhatsApp Business automation, lead scoring, customer journey mapping, workflow automation, and CRM integration.'
+    'Automate your marketing with email automation, lead nurturing, WhatsApp campaigns, and workflow automation to scale your business. Email marketing automation, WhatsApp Business automation, lead scoring, customer journey mapping, workflow automation, and CRM integration.'
   )
 
   const services = [
@@ -47,7 +47,7 @@ export default function MarketingAutomationServices() {
               </Link>
             </div>
             <h1 className="text-5xl sm:text-6xl font-bold leading-tight mb-6">
-              Marketing Automation for <span className="text-accent">South Delhi</span> Businesses
+              Marketing <span className="text-accent">Automation</span>
             </h1>
             <p className="text-xl text-muted-foreground mb-8">
               Stop managing everything manually. Automate your customer communications, nurture leads 24/7, and scale your business with intelligent workflows that convert.
@@ -174,7 +174,7 @@ export default function MarketingAutomationServices() {
               Ready to Automate Your Marketing?
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
-              Let's build automation workflows that nurture leads, delight customers, and drive revenue growth for your South Delhi business.
+              Let's build automation workflows that nurture leads, delight customers, and drive revenue growth for your business.
             </p>
             <Link
               href="/contact"

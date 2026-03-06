@@ -5,8 +5,8 @@ import { Calendar, User } from 'lucide-react'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Cost of Digital Marketing Services in Delhi (2026 Guide)',
-  description: 'Complete pricing guide for digital marketing services in Delhi. Learn what to expect for SEO, Google Ads, social media, and web development.',
+  title: 'Cost of Digital Marketing Services (2026 Guide) | Magnefiq',
+  description: 'Complete pricing guide for digital marketing services. Learn what to expect for SEO, Google Ads, social media, and web development.',
   alternates: {
     canonical: './',
   },
@@ -64,7 +64,7 @@ export default function BlogPost() {
               </span>
             </div>
             <h1 className="text-5xl sm:text-6xl font-bold leading-tight mb-6">
-              Cost of Digital Marketing Services in Delhi (2026 Guide)
+              Cost of Digital Marketing Services (2026 Guide)
             </h1>
             <div className="flex flex-col sm:flex-row gap-6 text-muted-foreground">
               <div className="flex items-center gap-2">
@@ -84,7 +84,7 @@ export default function BlogPost() {
           <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="prose prose-invert max-w-none">
               <p className="text-lg text-muted-foreground mb-8">
-                One of the most common questions businesses ask is: "How much does digital marketing cost?" The answer isn't simple, as pricing varies based on service type, complexity, and agency expertise. Here's a comprehensive breakdown of digital marketing pricing in Delhi for 2026.
+                One of the most common questions businesses ask is: "How much does digital marketing cost?" The answer isn't simple, as pricing varies based on service type, complexity, and agency expertise. Here's a comprehensive breakdown of digital marketing pricing for 2026.
               </p>
 
               <h2 className="text-3xl font-bold mt-8 mb-4">Pricing Breakdown by Service</h2>
@@ -113,7 +113,7 @@ export default function BlogPost() {
 
               <h3 className="text-2xl font-semibold mt-6 mb-3">3. Geographic Focus</h3>
               <p>
-                Local SEO (South Delhi businesses) is cheaper than national or international SEO. If you target multiple cities or countries, expect higher costs.
+                Local SEO (service-area businesses) is often more affordable than national or international SEO. If you target multiple cities or countries, expect higher costs.
               </p>
 
               <h3 className="text-2xl font-semibold mt-6 mb-3">4. Agency Reputation & Experience</h3>
@@ -132,12 +132,12 @@ export default function BlogPost() {
               </p>
 
               <p className="bg-accent/10 border-l-4 border-accent p-4 rounded my-6">
-                <strong>Pro Tip:</strong> Ask agencies for guaranteed results or performance-based pricing. Many agencies in Delhi offer flexible pricing models to align costs with your results.
+                <strong>Pro Tip:</strong> Ask agencies for guaranteed results or performance-based pricing. Many agencies offer flexible pricing models to align costs with your results.
               </p>
 
               <h2 className="text-3xl font-bold mt-8 mb-4">Average Cost to Get Started</h2>
               <p>
-                For a typical small-to-medium South Delhi business looking to get serious about digital marketing, budget at least ₹50,000-₹1,50,000 per month for a comprehensive approach (SEO + Social Media + Google Ads).
+                For a typical small-to-medium business looking to get serious about digital marketing, budget at least ₹50,000-₹1,50,000 per month for a comprehensive approach (SEO + Social Media + Google Ads).
               </p>
               <p>
                 This investment can easily generate 2-5x return within 6-12 months if executed correctly.

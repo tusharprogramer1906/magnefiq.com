@@ -50,7 +50,7 @@ export default function BlogPost() {
         <article className="py-12 bg-background">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 prose prose-invert max-w-none">
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              One of the most common questions we hear from South Delhi businesses is: "Should I invest in SEO or Google Ads?" The short answer is: it depends. But let's dive deeper into both strategies to help you make the right choice for your business.
+              One of the most common questions we hear from businesses is: "Should I invest in SEO or Google Ads?" The short answer is: it depends. But let's dive deeper into both strategies to help you make the right choice for your business.
             </p>
 
             <h2 className="text-3xl font-bold mt-10 mb-4">What is SEO?</h2>
@@ -142,9 +142,9 @@ export default function BlogPost() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold mt-10 mb-4">Our Recommendation for South Delhi Businesses</h2>
+            <h2 className="text-3xl font-bold mt-10 mb-4">Our Recommendation for Businesses</h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Most South Delhi businesses benefit from a 70/30 or 60/40 split:
+              Most businesses benefit from a 70/30 or 60/40 split:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 mb-6">
               <li><strong>70% SEO, 30% Google Ads</strong> for long-term, sustainable growth</li>
@@ -181,15 +181,15 @@ export default function BlogPost() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {[
                 {
-                  title: 'Complete Local SEO Checklist for South Delhi Businesses',
+                  title: 'Complete Local SEO Checklist for Businesses',
                   slug: 'local-seo-checklist-south-delhi-businesses',
                 },
                 {
-                  title: 'Cost of Digital Marketing Services in Delhi (2026 Guide)',
+                  title: 'Cost of Digital Marketing Services (2026 Guide)',
                   slug: 'cost-digital-marketing-services-delhi-2025',
                 },
                 {
-                  title: 'How to Choose the Right Digital Marketing Agency in South Delhi',
+                  title: 'How to Choose the Right Digital Marketing Agency',
                   slug: 'choose-digital-marketing-agency-south-delhi',
                 },
               ].map((post) => (

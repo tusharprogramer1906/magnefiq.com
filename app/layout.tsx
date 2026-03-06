@@ -17,11 +17,11 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://magnefiq.in'),
-  title: 'Digital Marketing Agency in South Delhi | Magnefiq – Be Seen, Be Chosen',
-  description: 'Magnefiq is a results-driven digital marketing agency in South Delhi offering SEO, local SEO, social media marketing, Google Ads, and website development.',
+  title: 'Global Digital Marketing Agency | Magnefiq – Be Seen, Be Chosen',
+  description: 'Magnefiq is a performance-driven digital marketing agency helping businesses worldwide grow through SEO, Paid Advertising, Social Media Marketing, and High-Converting Websites.',
   generator: 'Magnefiq',
   applicationName: 'Magnefiq',
-  keywords: ['digital marketing', 'SEO', 'digital marketing agency', 'South Delhi', 'Google Ads', 'social media marketing'],
+  keywords: ['digital marketing', 'SEO', 'digital marketing agency', 'performance marketing', 'Google Ads', 'social media marketing'],
   authors: [{ name: 'Magnefiq' }],
   creator: 'Magnefiq',
   alternates: {
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     url: 'https://magnefiq.in',
     siteName: 'Magnefiq',
-    title: 'Digital Marketing Agency in South Delhi | Magnefiq',
-    description: 'Results-driven digital marketing agency offering SEO, social media, Google Ads, and website development.',
+    title: 'Global Digital Marketing Agency | Magnefiq',
+    description: 'Performance-driven digital marketing agency helping businesses worldwide grow through SEO, paid ads, social media, and web development.',
     images: [
       {
         url: '/images/magnefiq-20logo-20-281-29-20-281-29.png',
