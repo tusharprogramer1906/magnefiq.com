@@ -1,0 +1,21 @@
+<svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Yellow M with lightning -->
+  <g id="m-icon">
+    <!-- Left stroke of M -->
+    <path d="M 50 250 L 50 100" stroke="#ffa500" stroke-width="40" fill="none" stroke-linecap="round"/>
+    <!-- Right stroke of M -->
+    <path d="M 150 250 L 150 100" stroke="#ffa500" stroke-width="40" fill="none" stroke-linecap="round"/>
+    <!-- Lightning bolts (connecting M) -->
+    <path d="M 80 140 L 120 140" stroke="#ffa500" stroke-width="40" fill="none" stroke-linecap="round"/>
+    <!-- Decorative lightning bolts -->
+    <path d="M 40 80 L 50 100 L 35 110 L 48 130" stroke="#ffa500" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 70 50 L 75 70 L 62 75 L 72 95" stroke="#ffa500" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 100 40 L 105 65" stroke="#ffa500" stroke-width="10" fill="none" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Text "magnefiq" -->
+  <text x="160" y="220" font-family="Arial, sans-serif" font-size="90" font-weight="bold" fill="#000000">magnefiq</text>
+  
+  <!-- Tagline -->
+  <text x="160" y="250" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="#333333" letter-spacing="3">BE SEEN, BE CHOSEN</text>
+</svg>
