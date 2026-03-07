@@ -14,7 +14,7 @@ export const getLocalBusinessSchema = () => {
     url: siteUrl,
     logo: `${siteUrl}/Magnefiq.svg`,
     image: `${siteUrl}/Magnefiq.svg`,
-    telephone: '+91-8527350322',
+    telephone: ['+91-8527350322', '+1 (562) 228-9910'],
     email: 'magnefiq.co@gmail.com',
     slogan: 'Be Seen. Be Chosen.',
     description: 'Magnefiq is a performance-driven digital marketing agency helping businesses worldwide grow through SEO, paid advertising, social media marketing, Google Ads, and website development. We help growth-focused businesses achieve top rankings and drive measurable growth through data-driven strategies.',
@@ -73,7 +73,7 @@ export const getServiceSchema = (serviceType: string, serviceName: string, descr
       '@type': 'Organization',
       name: 'Magnefiq',
       url: siteUrl,
-      telephone: '+91-8527350322',
+      telephone: ['+91-8527350322', '+15622289910'],
       address: {
         '@type': 'PostalAddress',
         addressLocality: 'New Delhi',

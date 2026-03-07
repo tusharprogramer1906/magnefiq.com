@@ -63,9 +63,14 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="text-lg font-bold mb-1">Phone</h3>
-                    <a href="tel:+918527350322" className="text-muted-foreground hover:text-accent transition-colors">
-                      +91-8527350322
-                    </a>
+                    <div className="flex flex-col gap-1">
+                      <a href="tel:+918527350322" className="text-muted-foreground hover:text-accent transition-colors">
+                        +91-8527350322
+                      </a>
+                      <a href="tel:+15622289910" className="text-muted-foreground hover:text-accent transition-colors">
+                        +1 (562) 228-9910
+                      </a>
+                    </div>
                   </div>
                 </div>
 

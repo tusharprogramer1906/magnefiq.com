@@ -97,9 +97,14 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Phone size={16} className="text-accent" />
-                <a href="tel:+918527350322" className="text-muted-foreground hover:text-accent transition-colors">
-                  +91-8527350322
-                </a>
+                <div className="flex flex-col gap-0.5">
+                  <a href="tel:+918527350322" className="text-muted-foreground hover:text-accent transition-colors">
+                    +91-8527350322
+                  </a>
+                  <a href="tel:+15622289910" className="text-muted-foreground hover:text-accent transition-colors">
+                    +1 (562) 228-9910
+                  </a>
+                </div>
               </li>
               <li className="flex items-start gap-2">
                 <MapPin size={16} className="text-accent mt-1" />
